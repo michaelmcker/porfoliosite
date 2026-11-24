@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-24T01:44:55.086Z",
+  "generatedAt": "2026-11-24T23:32:50.905Z",
   "windows": {
     "searchConsole": {
       "startDate": "2026-10-25",
@@ -32,14 +32,14 @@
       "trackedActions": 8
     },
     "dataForSeo": {
-      "rankedKeywords": 151,
-      "rankingPages": 25,
-      "sourceUpdatedAt": "2026-10-20 01:18:24 +00:00"
+      "rankedKeywords": 160,
+      "rankingPages": 26,
+      "sourceUpdatedAt": "2026-11-13 04:45:36 +00:00"
     },
     "googleBusinessProfile": null
   },
   "update": {
     "state": "verified",
-    "generatedAt": "2026-11-24T01:44:55.086Z"
+    "generatedAt": "2026-11-24T23:32:50.905Z"
   }
 }
