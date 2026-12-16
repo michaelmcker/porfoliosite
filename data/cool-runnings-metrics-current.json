@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T07:03:26.303Z",
+  "generatedAt": "2026-12-16T22:15:04.090Z",
   "windows": {
     "searchConsole": {
       "startDate": "2026-11-16",
@@ -40,6 +40,6 @@
   },
   "update": {
     "state": "verified",
-    "generatedAt": "2026-12-16T07:03:26.303Z"
+    "generatedAt": "2026-12-16T22:15:04.090Z"
   }
 }
