@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T22:15:04.090Z",
+  "generatedAt": "2026-12-17T19:09:31.508Z",
   "windows": {
     "searchConsole": {
-      "startDate": "2026-11-16",
-      "endDate": "2026-12-13"
+      "startDate": "2026-11-17",
+      "endDate": "2026-12-14"
     },
     "ga4": {
-      "startDate": "2026-11-18",
-      "endDate": "2026-12-15"
+      "startDate": "2026-11-19",
+      "endDate": "2026-12-16"
     },
     "dataForSeo": {
       "cadence": "weekly database, checked daily"
@@ -17,29 +17,29 @@
   },
   "metrics": {
     "searchConsole": {
-      "clicks": 48,
-      "impressions": 20890,
-      "pageRows": 112,
-      "pageRowsPosition1To10": 47,
+      "clicks": 47,
+      "impressions": 21089,
+      "pageRows": 114,
+      "pageRowsPosition1To10": 48,
       "queryRows": 1190,
-      "queryRowsPosition1To10": 207
+      "queryRowsPosition1To10": 199
     },
     "ga4": {
-      "formSubmissions": 5,
+      "formSubmissions": 6,
       "phoneClicks": 0,
       "whatsappClicks": 0,
-      "websiteConversions": 5,
-      "trackedActions": 5
+      "websiteConversions": 6,
+      "trackedActions": 6
     },
     "dataForSeo": {
-      "rankedKeywords": 220,
-      "rankingPages": 30,
-      "sourceUpdatedAt": "2026-11-13 04:45:36 +00:00"
+      "rankedKeywords": 296,
+      "rankingPages": 36,
+      "sourceUpdatedAt": "2026-11-21 10:14:37 +00:00"
     },
     "googleBusinessProfile": null
   },
   "update": {
     "state": "verified",
-    "generatedAt": "2026-12-16T22:15:04.090Z"
+    "generatedAt": "2026-12-17T19:09:31.508Z"
   }
 }
