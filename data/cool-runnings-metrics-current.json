@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T20:58:17.897Z",
+  "generatedAt": "2027-01-01T21:23:43.127Z",
   "windows": {
     "searchConsole": {
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-28"
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-29"
     },
     "ga4": {
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-30"
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-31"
     },
     "dataForSeo": {
       "cadence": "weekly database, checked daily"
@@ -17,12 +17,12 @@
   },
   "metrics": {
     "searchConsole": {
-      "clicks": 31,
-      "impressions": 19052,
-      "pageRows": 121,
-      "pageRowsPosition1To10": 51,
-      "queryRows": 999,
-      "queryRowsPosition1To10": 139
+      "clicks": 29,
+      "impressions": 18721,
+      "pageRows": 122,
+      "pageRowsPosition1To10": 52,
+      "queryRows": 989,
+      "queryRowsPosition1To10": 136
     },
     "ga4": {
       "formSubmissions": 5,
@@ -40,6 +40,6 @@
   },
   "update": {
     "state": "verified",
-    "generatedAt": "2026-12-31T20:58:17.897Z"
+    "generatedAt": "2027-01-01T21:23:43.127Z"
   }
 }
